@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>voledantuan portfolio</title>
+<meta name="claude:search" content="Website portfolio cá nhân của một người làm Marketing Media ngành du lịch tại Đà Nẵng: thiết kế sự kiện, đồ họa, video, dự án DIFF 2026 và social media. Người xem bấm ảnh để phóng to, mở video YouTube, TikTok và xem thông tin liên hệ. Nền xanh đen, chữ trắng và xanh dương. Portfolio, CV, hồ sơ năng lực cá nhân.">
+<meta name="description" content="Võ Lê Dân Tuấn, Marketing Media tại Đà Nẵng. Kể câu chuyện thương hiệu du lịch bằng hình ảnh, video và nội dung truyền thông sáng tạo.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@115,900&family=Be+Vietnam+Pro:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#01050e;--ink:#fff;--soft:#bccbe0;--blue:#2fa6ff;--sky:#8fd0ff;--btn:#0a69c7;--navy:#063a6e;--chip:#07223f;--line:#38547f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{background:var(--bg)}body{margin:0;color:var(--ink);font:400 16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+h1,h2,h3{font-family:Archivo,"Arial Black",sans-serif;font-stretch:115%;font-weight:900;text-transform:uppercase;line-height:1.16;margin:0;text-wrap:balance}
+h1 span,h2 span,h3 span{display:block;color:var(--blue)}
+h1,h2,h3{display:grid}h1{font-size:clamp(38px,5.5vw,76px)}h2{font-size:clamp(34px,4.8vw,64px)}h3{font-size:clamp(25px,3.1vw,40px)}
+h4{font-size:22px;font-weight:700;margin:0 0 16px;line-height:1.3}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+section{padding-block:clamp(56px,8vw,104px)}
+article{margin-top:clamp(56px,7vw,96px)}
+.lead{color:var(--soft);max-width:66ch;margin:16px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:6px 20px;border-radius:99px;background:var(--btn);color:#fff;font-weight:700;font-size:14px;transition:background .2s}
+.btn:hover,a:hover>.btn{background:#1482ea}.big{min-height:52px;padding-inline:28px;font-size:16px}
+header{position:sticky;top:0;z-index:5}
+header::before{content:"";position:absolute;inset:0 0 -44px;background:linear-gradient(#01050e 38%,#01050ecc 62%,#01050e00);pointer-events:none}
+header .wrap{position:relative}
+header .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
+header strong{font:900 18px Archivo,sans-serif;font-stretch:115%;margin-right:auto;white-space:nowrap}
+nav{display:flex;align-items:center;gap:4px}
+nav a:not(.btn){padding:10px 12px;font-size:15px;color:#d6e2f2;white-space:nowrap}nav a:not(.btn):hover{color:var(--sky)}
+#menu{display:none;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:99px;background:none;color:#fff;font:500 15px "Be Vietnam Pro",sans-serif}
+.hero{padding-block:clamp(28px,4vw,56px) 0}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:16px}
+.top small{display:block;margin-bottom:10px;font-size:20px;color:var(--blue)}.top p{font-size:clamp(17px,1.7vw,21px);color:#d6e2f2;max-width:24em;margin:20px 0 0}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin:36px 0;padding:24px 0;border-block:1px solid var(--line)}
+dt{color:var(--soft);font-size:14px}dd{margin:4px 0 0;font-weight:700}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.picks a{position:relative;aspect-ratio:1.29;border-radius:12px;overflow:hidden}
+.picks img{width:100%;height:100%;object-fit:cover;transition:transform .4s}.picks a:hover img{transform:scale(1.04)}
+.picks div{position:absolute;inset:auto 0 0;padding:14px 20px;background:#020c1fd9;font-size:14px;color:var(--sky)}.picks b{display:block;color:#fff;font-size:clamp(16px,1.6vw,20px)}
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px)}
+.about h4{color:var(--blue);font-weight:400;margin:28px 0 12px}
+.about .lead{margin-bottom:32px}
+.job{display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px 24px;border-top:1px solid var(--line);padding:24px 0 28px}
+.job time{display:block;color:var(--blue);font-size:15px}.job b{font-size:19px;line-height:1.35}.job p{margin:4px 0 0}.job p+p{color:var(--soft);margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.chips li,.tags li{background:var(--chip);border:1px solid #12406f;border-radius:99px;padding:9px 20px;font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:10px 0;list-style:none;margin:22px 0 0;padding:0}
+.tags li{font-size:14px;padding:7px 18px}.tags li+li{margin-left:20px;position:relative}
+.tags li+li::before{content:"";position:absolute;right:100%;top:50%;width:21px;border-top:1px solid #12406f}
+.tags li:last-child{background:var(--btn)}
+.flare{background:var(--navy) url(img/flare.webp) center/cover;text-align:center}.flare h2 span{color:var(--sky)}
+.flare small{font-size:22px;color:var(--sky)}.flare .lead{margin-inline:auto;color:#dcebfb;max-width:34em}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 16px;margin-top:44px;color:#dcebfb}
+.nums b{display:block;color:#fff;font:900 clamp(38px,5vw,64px)/1.1 Archivo,sans-serif;font-stretch:115%;margin-bottom:8px}
+.jobs{margin-top:40px;border-bottom:1px solid var(--line)}
+.jobs a{display:grid;grid-template-columns:48px minmax(0,4fr) minmax(0,6fr) 32px;gap:16px;align-items:baseline;padding:26px 0;border-top:1px solid var(--line);transition:background .2s}
+.jobs a:hover{background:#06162b}.jobs i{font-style:normal;color:var(--blue)}.jobs b{font-size:22px;line-height:1.3}.jobs span{color:var(--soft)}
+.gal{display:grid;gap:22px;margin-top:28px}h4+.gal{margin-top:0}
+.row{display:flex;gap:14px;align-items:flex-start}
+figure{margin:0;flex:var(--r) 1 0}
+figure button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+figure img,figure video{width:100%;aspect-ratio:var(--r);border-radius:10px;border:3px solid #fff;background:#fff;object-fit:cover}
+figure video{background:#000}
+figure button:hover img{border-color:var(--blue)}
+figcaption{color:var(--soft);font-size:13px;line-height:1.4;margin-top:8px;overflow-wrap:break-word}
+.side{display:grid;grid-template-columns:minmax(0,3.4fr) minmax(0,6fr);gap:24px}.side .gal{margin:0}
+.promo{display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between;background:var(--navy);border-radius:16px;padding:clamp(24px,4vw,52px)}.promo h3 span{color:var(--sky)}.promo .lead{color:#dcebfb}
+.vids{display:grid;gap:28px 16px;list-style:none;margin:28px 0 0;padding:0}h4+.vids{margin:0}
+.tall{grid-template-columns:repeat(5,minmax(0,1fr))}.wide{grid-template-columns:repeat(3,minmax(0,1fr))}
+.vids a{display:flex;flex-direction:column;height:100%}
+.vids img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;transition:opacity .2s}.tall img{aspect-ratio:3/4}.vids a:hover img{opacity:.82}
+.vids strong{margin:12px 0 14px;line-height:1.4}.tall strong{font-size:15px}.vids .btn{margin-top:auto;align-self:flex-start}
+/* Trang Dự án: vị trí từng ảnh theo đúng bản Canva, co giãn theo bề ngang */
+.canva{margin-top:4.2%;overflow-x:clip}.b button img{border-radius:11%/10%}#year-end-party h3{font-size:clamp(24px,2.35vw,32px)}
+.stage{position:relative;container-type:inline-size;width:var(--w);margin-left:var(--x)}
+.stage button{position:absolute;padding:0;border:0;background:none;cursor:zoom-in}
+.stage button img{width:100%}.stage .fr img{border:clamp(2px,.45vw,4px) solid #fff;border-radius:clamp(5px,.9vw,11px)}
+.stage button:hover{z-index:2}
+.stage h4{position:absolute;margin:0;font-weight:400;color:var(--soft);font-size:var(--s);line-height:1.25;white-space:nowrap}
+.duo{position:relative;aspect-ratio:1160/690}.duo .stage{position:absolute;margin:0;left:var(--x)}.a1{top:5.07%}.a2{top:0}
+.phone{position:absolute;max-width:none;rotate:-20.41deg}
+.b{margin-top:1.7%}.c{margin-top:2.1%}.d{margin-top:4.3%}
+.framed img{border:3px solid #fff}
+.airy{gap:34px}.airy .row{gap:clamp(12px,3vw,40px)}
+.social{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;margin-top:28px}.social .gal{margin:0}
+.end h2{font-size:clamp(40px,7vw,92px);margin-top:14px}.end .facts{text-align:left;border-color:#3f6d9c;margin:56px 0 28px;grid-template-columns:2fr 2fr 3fr 1.3fr}.end dt{color:#c3dcf5}.end dd{font-size:clamp(16px,1.7vw,21px);overflow-wrap:anywhere}.end dd a{display:inline-block;padding:8px 0}.end dd a:hover{color:var(--sky)}.end p{margin:0;color:#dcebfb}
+/* Trang Travel event designer: mỗi đoàn là một sân khấu, --g là màu riêng của đoàn */
+.case{padding:clamp(18px,3.4vw,48px);border-radius:28px;border:1px solid color-mix(in srgb,var(--g) 45%,#17406f);background:radial-gradient(circle at 82% 8%,color-mix(in srgb,var(--g) 38%,#06204a) 0,#06204a 42%,#020a1a 100%);box-shadow:0 30px 90px color-mix(in srgb,var(--g) 16%,#0000)}
+#event article.case+article.case{margin-top:clamp(28px,4vw,56px)}
+.lead-in{display:grid;grid-template-columns:minmax(0,4.4fr) minmax(0,7.6fr);gap:clamp(20px,3vw,44px);align-items:center}
+#toyota .lead-in>div:first-child{order:1}@media(min-width:761px){#toyota .lead-in{grid-template-columns:minmax(0,7.6fr) minmax(0,4.4fr)}}#toyota h3,#mipec h3{font-size:clamp(24px,2.7vw,36px)}
+#toyota{background:radial-gradient(circle at 18% 8%,color-mix(in srgb,var(--g) 34%,#06204a) 0,#06204a 42%,#020a1a 100%)}
+.pick{gap:10px 8px}.pick li,.pick li:last-child{margin:0!important;padding:0;border:0;background:none}.pick li::before{display:none}
+.pick button{min-height:44px;padding:8px 18px;border-radius:99px;border:1px solid color-mix(in srgb,var(--g) 50%,#1b4a80);background:#04132ab3;color:#fff;font:500 15px "Be Vietnam Pro",sans-serif;cursor:pointer;transition:background .25s,color .25s,translate .25s}
+.pick button:hover{translate:0 -2px}.pick [aria-pressed=true]{background:var(--g);color:#020a1a;font-weight:700}
+.show{position:relative;aspect-ratio:16/10;border-radius:20px;overflow:clip;background:linear-gradient(#01050e 0 70%,#06152c 70%,#01050e);display:grid;place-items:center;border:1px solid #ffffff1f}
+.show i{position:absolute;top:-8%;left:50%;width:46%;height:112%;margin-left:-23%;background:linear-gradient(color-mix(in srgb,var(--g) 75%,#fff),#0000 88%);opacity:.3;clip-path:polygon(47% 0,53% 0,100% 100%,0 100%);transform-origin:50% 0;animation:sway 7s ease-in-out infinite alternate}
+.show i:nth-child(1){left:12%;--a:-22deg;--b:-4deg}.show i:nth-child(2){left:88%;--a:22deg;--b:4deg;animation-duration:8.5s}.show i:nth-child(3){--a:-9deg;--b:9deg;animation-duration:10s;opacity:.18}
+@keyframes sway{from{transform:rotate(var(--a))}to{transform:rotate(var(--b))}}
+.show button{position:absolute;inset:9% 7% 17%;padding:0;border:0;background:none;cursor:zoom-in}
+.show img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 26px color-mix(in srgb,var(--g) 65%,#0000));transition:scale .5s cubic-bezier(.16,1,.3,1)}.show button:hover img{scale:1.03}
+.show p{position:absolute;inset:auto 0 0;margin:0;padding:10px;text-align:center;font-weight:700}
+.case .gal{gap:16px;margin-top:clamp(20px,3vw,36px)}.case .row{gap:16px}
+.case figure img{border:0;border-radius:12px;box-shadow:0 10px 30px #0008}.case figure{transition:opacity .4s,filter .4s}.case figcaption{color:#cfdcee}
+.case .dim{opacity:.16;filter:grayscale(1)}.case .hit img{outline:3px solid var(--g);outline-offset:3px}
+.reels{display:grid;gap:22px;margin-top:32px}.reel{position:relative;display:flex;gap:16px;overflow-x:auto;margin-inline:calc(50% - 50vw);padding:10px 16px;scrollbar-width:none}.reel::-webkit-scrollbar{display:none}
+.reel figure{--h:clamp(150px,18.5vw,250px);flex:none;width:calc(var(--r)*var(--h));max-width:none}.reel figure img{border:0;border-radius:14px;box-shadow:0 12px 34px #0009}.reel figcaption{white-space:nowrap}
+#hold{border:0;font-family:inherit;cursor:pointer}
+/* Trang Graphic designer */
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.jump a{padding:10px 20px;border-radius:99px;border:1px solid #2a68ad;background:#0a2c5699;font-weight:500;transition:background .25s,translate .25s}.jump a:hover{background:var(--btn);translate:0 -2px}
+.ctl{display:flex;gap:10px}.ctl .btn{border:0;font-family:inherit;cursor:pointer}
+.book{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,3vw,44px);align-items:center;padding:clamp(20px,3.4vw,48px);border-radius:28px;border:1px solid #2a68ad;background:radial-gradient(circle at 78% 30%,#1f8df0 0,#0b57b8 38%,#052a5e 78%);box-shadow:0 30px 90px #0a5fd63d}
+.book h3 span{color:var(--sky)}.book .lead{color:#dcebfb}
+.now{margin:26px 0 18px;display:grid;gap:2px}.now b{font-size:20px;line-height:1.35}.now span{color:var(--sky);font-variant-numeric:tabular-nums}
+.book .ctl .btn{background:#fff;color:#063a6e}.book .ctl .btn:hover{background:var(--sky)}
+#spread{padding:0;border:0;background:none;cursor:zoom-in;perspective:1500px;aspect-ratio:1.413;width:100%}
+#spread img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 22px 26px #01122b99);transform:rotateY(-9deg) rotateX(3deg);transition:transform .6s cubic-bezier(.16,1,.3,1)}#spread:hover img{transform:none}
+.thumbs{grid-column:1/-1;display:flex;gap:10px;overflow-x:auto;padding:6px 4px 12px;scrollbar-width:thin;scrollbar-color:var(--sky) #0000}
+.thumbs button{flex:none;height:74px;padding:0;border:2px solid #0000;border-radius:9px;overflow:hidden;background:none;cursor:pointer;opacity:.62;transition:opacity .25s,border-color .25s,translate .25s}.thumbs img{height:100%;width:auto;max-width:none}
+.thumbs button:hover{opacity:1;translate:0 -3px}.thumbs [aria-current]{opacity:1;border-color:#fff}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}.bento>div{display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding-inline:14px}.bento>div figure{flex:none}
+.bento figure img,.flow figure img,.pair figure img{border:0;border-radius:14px;box-shadow:0 18px 50px #000c}
+.cards{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,7fr);gap:24px;align-items:center;border-radius:28px;border:1px solid #2a68ad;padding:clamp(24px,4vw,56px);background:linear-gradient(115deg,#020916 35%,#0a55b5)}
+.pair{display:grid;perspective:1400px;padding-block:3% 5%}.pair figure{grid-area:1/1;width:56%;transition:translate .7s cubic-bezier(.16,1,.3,1),rotate .7s cubic-bezier(.16,1,.3,1)}
+.pair figure:first-child{justify-self:end;margin-top:15%;rotate:4deg;z-index:1}.pair figure:last-child{rotate:-6deg}
+.pair:hover figure:first-child{rotate:1deg;translate:2% 4%}.pair:hover figure:last-child{rotate:-1deg;translate:-2% -4%}.pair figcaption{color:#dcebfb}.pair figure:first-child figcaption{text-align:right}
+.hrow{display:flex;flex-wrap:wrap;gap:20px;align-items:end;justify-content:space-between}
+.flow{position:relative;--f:clamp(210px,25vw,330px);display:flex;gap:clamp(8px,1.4vw,20px);margin-inline:calc(50% - 50vw);padding:36px calc(50vw - var(--f)/2) 28px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.flow::-webkit-scrollbar{display:none}
+.flow figure{flex:none;width:var(--f);scroll-snap-align:center}.flow figcaption{text-align:center;font-size:15px;margin-top:16px;color:#dcebfb}
+/* Nền xanh dương và đen chuyển động */
+#sky{position:fixed;inset:0;z-index:-1;overflow:hidden;background:linear-gradient(160deg,#01050e 0%,#031a3d 48%,#01050e 100%)}
+#sky i{position:absolute;border-radius:50%;will-change:transform}
+#sky i:nth-child(1){width:85vmax;height:85vmax;left:-32vmax;top:-30vmax;background:radial-gradient(closest-side,#0b62d680,#0b62d600);animation:d1 24s ease-in-out infinite alternate}
+#sky i:nth-child(2){width:75vmax;height:75vmax;right:-28vmax;bottom:-30vmax;background:radial-gradient(closest-side,#0a7fe873,#0a7fe800);animation:d2 29s ease-in-out infinite alternate}
+#sky i:nth-child(3){width:55vmax;height:55vmax;left:30vw;top:22vh;background:radial-gradient(closest-side,#010308e6,#01030800);animation:d3 21s ease-in-out infinite alternate}
+#sky::after{content:"";position:absolute;inset:0;background:linear-gradient(#5fb4ff12 1px,#0000 1px) 0 0/72px 72px,linear-gradient(90deg,#5fb4ff12 1px,#0000 1px) 0 0/72px 72px;-webkit-mask:radial-gradient(ellipse at 70% 30%,#000,#0000 72%);mask:radial-gradient(ellipse at 70% 30%,#000,#0000 72%)}
+@keyframes d1{to{transform:translate(38vw,34vh) scale(1.15)}}
+@keyframes d2{to{transform:translate(-40vw,-30vh) scale(1.2)}}
+@keyframes d3{to{transform:translate(-26vw,18vh) scale(1.25)}}
+#event,#video,#social{background:linear-gradient(#0a4da000,#0a4da059 14%,#0a4da033 60%,#0a4da000)}
+#graphic,#du-an{background:linear-gradient(#01050e00,#01050ea6 12%,#01050ea6 88%,#01050e00)}
+.about>div>img,.social>img{background:#01050e;border:1px solid #1d4f8c;border-radius:20px;padding:clamp(10px,1.6vw,22px);box-shadow:0 0 60px #0a69c74d}
+/* Hiệu ứng */
+#bar{position:fixed;inset:0 0 auto;height:3px;z-index:9;background:linear-gradient(90deg,var(--btn),var(--sky));transform:scaleX(0);transform-origin:0 50%}
+.hid{opacity:0}
+.ln{display:block;overflow:clip;padding:.2em .06em .16em 0;margin:-.2em 0 -.16em}.ln i{display:block;font-style:normal}
+.btn{box-shadow:0 0 22px #0a69c766;transition:background .25s,box-shadow .25s,translate .25s}
+.btn:hover,a:hover>.btn{box-shadow:0 0 34px #1e9bf5b3;translate:0 -2px}
+nav a:not(.btn){position:relative}nav a:not(.btn)::after{content:"";position:absolute;inset:auto 12px 5px;height:2px;border-radius:2px;background:var(--blue);scale:0 1;transition:scale .3s}
+nav a:not(.btn):hover::after,nav a.on::after{scale:1 1}nav a.on{color:#fff!important}
+.hero,.flare{position:relative;overflow:clip}.hero .wrap,.flare>.wrap{position:relative}
+.hero canvas,.flare canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero::before{content:"";position:absolute;right:-8%;top:-12%;width:62%;aspect-ratio:1;background:radial-gradient(closest-side,#0a55a855,#0a55a800);animation:breathe 7s ease-in-out infinite alternate}
+.globe{position:relative;animation:float 6.5s ease-in-out infinite alternate}
+.globe img{width:100%}
+.globe svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.plane{offset-path:path("M9 281A212 44 -17 0 0 415 157A212 44 -17 0 0 9 281");animation:orbit 11s linear infinite}
+.picks a,.vids a,.promo,.jobs a{transition:box-shadow .35s,border-color .35s,background .3s,translate .35s}
+.picks a{border:1px solid #1b3b66;transform-style:preserve-3d}.picks a:hover{border-color:var(--blue);box-shadow:0 14px 50px #0a69c780}
+.go{display:block;color:var(--sky);font-weight:700;margin-top:4px}.go::after,.arr{display:inline-block;transition:translate .3s}.go::after{content:"→";margin-left:6px}.picks a:hover .go::after{translate:6px 0}
+.vids img,figure img,.stage button img{transition:border-color .3s,box-shadow .35s,scale .45s cubic-bezier(.2,.8,.2,1),opacity .3s}
+.vids a:hover img{opacity:1;scale:1.025;box-shadow:0 12px 40px #0a69c780}
+figure button:hover img,.stage button:hover img{scale:1.03;box-shadow:0 14px 44px #0a69c78c}
+.chips li,.tags li{transition:background .25s,border-color .25s,translate .25s}.chips li:hover{background:var(--btn);border-color:var(--blue);translate:0 -3px}
+.jobs a:hover b{color:var(--sky)}.jobs b{transition:color .25s,translate .3s}.jobs a:hover b{translate:10px 0}.jobs a i:last-child{transition:translate .3s}.jobs a:hover i:last-child{translate:6px 0}
+.promo{background:linear-gradient(110deg,var(--navy) 35%,#0c5cab 50%,var(--navy) 65%) 100% 0/300% 100%;animation:sheen 9s linear infinite}
+.phone.live{animation:float 5.5s ease-in-out infinite alternate}
+@keyframes float{from{translate:0 -8px}to{translate:0 12px}}
+@keyframes breathe{from{opacity:.55;scale:.94}to{opacity:1;scale:1.06}}
+@keyframes orbit{0%{offset-distance:0%;opacity:1}47%{opacity:1}53%{opacity:0}95%{opacity:0}100%{offset-distance:100%;opacity:1}}
+@keyframes sheen{to{background-position:-200% 0}}
+dialog{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;margin:0;padding:0;background:none;color:#fff;overflow:hidden}
+dialog::backdrop{background:none}
+dialog[open]{display:grid;place-items:center}
+.veil{position:absolute;inset:0;background:#01050ecc;backdrop-filter:blur(12px)}
+.panel{position:relative;display:grid;grid-template-rows:auto minmax(0,1fr);gap:14px;width:min(1120px,calc(100vw - 32px));height:min(860px,calc(100dvh - 56px));padding:20px;border-radius:22px;background:#071526;border:1px solid #1b3b66;box-shadow:0 0 90px #0a69c74d}
+.bar{display:flex;align-items:center;gap:10px}.bar p{margin:0 auto 0 0;color:var(--soft);font-size:14px;line-height:1.45}.bar b{display:block;color:#fff;font:900 clamp(17px,2vw,24px)/1.25 Archivo,sans-serif;font-stretch:115%}
+.bar .btn,#close{border:0;min-height:44px;font-family:inherit;cursor:pointer}
+#close{position:absolute;right:-10px;top:-16px;width:44px;border-radius:50%;background:#01050e;border:1px solid #3f6d9c;color:#fff;font-size:20px;transition:rotate .35s,background .25s}#close:hover{rotate:90deg;background:var(--btn)}
+.view{border-radius:12px;background:#01050e;overflow:auto;scrollbar-color:var(--blue) #0000;scrollbar-width:thin}
+.view.one{overflow:hidden}.view.one img{width:100%;height:100%;object-fit:contain}
+.view.many{padding:clamp(14px,2vw,28px)}.view.many p{margin:0 0 18px;max-width:62ch}.view.many img{width:100%;border-radius:10px;margin-bottom:16px}
+#ghost{position:fixed;left:0;top:0;border-radius:10px;object-fit:cover;transform-origin:0 0;pointer-events:none;max-width:none}
+[hidden]{display:none!important}
+@media(max-width:940px){
+ #menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;padding:8px max(16px,4vw) 20px;background:#01050e;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a:not(.btn){font-size:18px}nav .btn{justify-content:center;margin-top:8px}
+}
+@media(max-width:760px){
+ .lead-in{grid-template-columns:minmax(0,1fr)}#toyota .lead-in>div:first-child{order:0}.case{border-radius:22px}.show{aspect-ratio:4/3}.show button{inset:7% 4% 15%}.reel figure{flex:none;max-width:none}.case .row{gap:14px 10px}
+ .book,.cards{grid-template-columns:minmax(0,1fr)}.book{border-radius:22px}.now{margin:18px 0 14px}.thumbs button{height:60px}
+ #spread{order:1}.thumbs{order:2}
+ .bento{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.bento>div{grid-column:1/-1;order:-1;padding:0}.pair figure{width:78%}.pair figure:first-child{margin-top:52%}.bento figure,.flow figure,.pair figure{max-width:none}.bento>div figure{width:100%}
+ .facts,.nums{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .about,.side,.social{grid-template-columns:minmax(0,1fr)}
+ .tall{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .duo{aspect-ratio:auto}.duo .stage{position:relative;left:0;margin:0 auto;top:0}.duo .a1{width:100%}.duo .a2{width:62%;margin-top:28px}
+ .b,.c,.d{width:100%;margin:36px 0 0}.stage h4{font-size:max(15px,var(--s))}
+ .jobs a{grid-template-columns:32px minmax(0,1fr) 24px}.jobs span{grid-column:2;grid-row:2}
+ .row{flex-wrap:wrap;gap:16px 10px}figure{flex:var(--r) 1 calc(var(--r)*150px);max-width:calc(var(--r)*300px)}.end .facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.end .facts div:nth-child(3){grid-column:1/-1;order:-1}
+}
+@media(max-width:560px){
+ .top{grid-template-columns:minmax(0,1fr)}.tilt{max-width:330px;margin:-8px auto}
+ .picks,.wide{grid-template-columns:minmax(0,1fr)}.picks a{aspect-ratio:1.6}
+ .tall{grid-template-columns:repeat(2,minmax(0,1fr))}.job{grid-template-columns:minmax(0,1fr)}.job time{display:inline}
+ .panel{padding:14px}.bar{flex-wrap:wrap}.bar p{width:100%}#close{right:-6px}.bar .btn{flex:1;justify-content:center}
+ .veil{backdrop-filter:none;background:#01050ef2}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div id="sky" aria-hidden="true"><i></i><i></i><i></i></div>
+<div id="bar"></div>
+<header><div class="wrap"><strong><a href="#dau-trang">Dân Tuấn</a></strong><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#gioi-thieu">Giới thiệu</a><a href="#event">Event</a><a href="#graphic">Graphic</a><a href="#video">Video</a><a href="#du-an">Dự án</a><a href="#social">Social</a><a class="btn" href="#lien-he">Liên hệ</a></nav></div></header>
+<main>
+<section class="hero" id="dau-trang"><canvas id="stars" aria-hidden="true"></canvas><div class="wrap">
+<div class="top"><div><small>Portfolio 2027</small><h1>Võ Lê <span>Dân Tuấn.</span></h1><p>Kể câu chuyện thương hiệu du lịch bằng hình ảnh, video và nội dung truyền thông sáng tạo.</p></div><div class="tilt"><div class="globe"><img src="img/globe-2.webp" width="1299" height="1254" alt="Quả cầu xanh phát sáng mang biểu tượng định vị du lịch"><svg viewBox="0 0 433 418" aria-hidden="true"><path class="plane" fill="#fff" d="M13 0C13-1.6 11-2.4 8.500-2.400L3-2.400-3-11-6-11-3-2.400-8-2.400-10.500-5.500-13-5.500-11.500 0-13 5.500-10.500 5.500-8 2.400-3 2.400-6 11-3 11 3 2.400 8.500 2.400C11 2.400 13 1.600 13 0Z"/></svg></div></div></div>
+<dl class="facts"><div><dt>Vai trò</dt><dd>Marketing Media</dd></div><div><dt>Lĩnh vực</dt><dd>Du lịch, trải nghiệm, truyền thông số</dd></div><div><dt>Kênh</dt><dd>Facebook, Zalo, TikTok, YouTube</dd></div><div><dt>Địa điểm</dt><dd>Đà Nẵng</dd></div></dl>
+<div class="picks"><a href="#ho-so"><img src="img/p1-02.webp" alt=""><div>Graphic designer<b>Hồ sơ DANAGO</b><span class="go">Xem dự án</span></div></a><a href="#gioi-thieu-danago"><img src="img/p1-03.webp" alt=""><div>Video production<b>Giới thiệu DANAGO</b><span class="go">Xem dự án</span></div></a><a href="#year-end-party"><img src="img/p1-04.webp" alt=""><div>Freelance<b>Year End Party HTcons</b><span class="go">Xem dự án</span></div></a></div>
+</div></section>
+<section id="gioi-thieu"><div class="wrap about">
+<div><img src="img/resume.webp" width="1032" height="1206" alt="Chân dung Võ Lê Dân Tuấn, Marketing Media" loading="lazy">
+<h4>Kỹ năng</h4><ul class="chips"><li>Xây dựng thương hiệu</li><li>Sản xuất video</li><li>Nghiên cứu</li><li>Thiết kế hình ảnh</li></ul>
+<h4>Phần mềm</h4><ul class="chips"><li>CapCut</li><li>Canva</li><li>Lightroom</li></ul></div>
+<div><h2>Xin chào, <span>tôi là Tuấn.</span></h2><p class="lead">Tôi yêu thích việc kể câu chuyện thương hiệu bằng hình ảnh, video và những nội dung truyền thông sáng tạo, tập trung vào lĩnh vực du lịch, trải nghiệm và truyền thông số.</p>
+<div class="job"><div><time>09/2024</time> <time>10/2026</time></div><div><b>Công ty Cổ phần Du lịch DANAGO</b><p>Marketing Media</p><p>Lên ý tưởng và triển khai chiến dịch truyền thông đa kênh (Facebook, Zalo, TikTok). Sản xuất nội dung, thiết kế hình ảnh và quay dựng video quảng bá tour, sự kiện. Phối hợp các bộ phận triển khai nội dung, theo dõi, đánh giá hiệu quả chiến dịch và đề xuất cải thiện.</p></div></div>
+<div class="job"><div><time>02/2024</time> <time>08/2024</time></div><div><b>Công ty Du lịch VNTOUR Đà Nẵng</b><p>Nhân viên kinh doanh</p><p>Tìm kiếm, phát triển khách hàng doanh nghiệp B2B; gửi email giới thiệu tour, báo giá và chính sách hợp tác. Tư vấn, thiết kế lịch trình tour theo nhu cầu; nghiên cứu thị trường, lập kế hoạch kinh doanh, chăm sóc khách hàng và phối hợp điều hành tour.</p></div></div>
+<div class="job"><div><time>03/2023</time> <time>11/2023</time></div><div><b>Công ty TNHH Du lịch S9 Đà Nẵng</b><p>Nhân viên Marketing và Kinh doanh</p><p>Thiết kế poster, banner du lịch; quản lý và viết content cho Fanpage. Thiết kế chương trình tour, thu thập database Đà Nẵng. Sales sách và sales tour du lịch.</p></div></div></div>
+</div></section>
+<section class="flare"><div class="wrap"><h2>Từ ý tưởng <span>đến giá trị thực.</span></h2><div class="nums"><div><b>1.000</b>follower TikTok, xây kênh từ đầu</div><div><b>03+</b>Kinh nghiệm làm việc mảng Marketing</div><div><b>100+</b>Thiết kế truyền thông</div><div><b>50+</b>Video dựng và biên tập</div></div></div></section>
+<section><div class="wrap"><h2>Những việc <span>tôi làm.</span></h2><div class="jobs">
+<a href="#event"><i>01</i><b>Travel event designer</b><span>Thiết kế ấn phẩm nhận diện và truyền thông cho đoàn khách du lịch, sự kiện doanh nghiệp và chương trình MICE, theo chủ đề và hình ảnh thương hiệu của từng đoàn.</span><i>→</i></a>
+<a href="#graphic"><i>02</i><b>Graphic designer</b><span>Ấn phẩm đồ họa cho nhận diện thương hiệu và truyền thông: bám định hướng thương hiệu, bố cục hài hòa, thông tin rõ ràng.</span><i>→</i></a>
+<a href="#video"><i>03</i><b>Video production</b><span>Lên ý tưởng, quay dựng và biên tập video truyền thông nhằm truyền tải thông điệp, quảng bá thương hiệu và thu hút người xem.</span><i>→</i></a>
+<a href="#du-an"><i>04</i><b>Dự án tiêu biểu</b><span>Những dự án thể hiện năng lực sáng tạo, tư duy hình ảnh và kinh nghiệm triển khai sản phẩm truyền thông thực tế.</span><i>→</i></a>
+<a href="#social"><i>05</i><b>Social media</b><span>Xây dựng nội dung và thiết kế ấn phẩm trên mạng xã hội, lan tỏa hình ảnh thương hiệu, tăng tương tác và thu hút khách hàng.</span><i>→</i></a></div></div></section>
+<section id="event"><div class="wrap"><h2>Travel event <span>designer.</span></h2><p class="lead">Thiết kế ấn phẩm nhận diện và truyền thông cho đoàn khách du lịch, sự kiện doanh nghiệp và chương trình MICE, theo chủ đề và hình ảnh thương hiệu của từng đoàn.</p>
+<div class="jump"><a href="#hukan">HUKAN</a><a href="#toyota">Toyota Okayama</a><a href="#mipec">Mipec Palace &amp; Promes</a><a href="#doan-khac">Những đoàn khác</a></div>
+<article id="hukan" class="case" style="--g:#ff7a1f"><div class="lead-in"><div><h3>Đoàn <span>HUKAN.</span></h3>
+<p class="lead">Backdrop, bandroll, standee, bảng số xe và hashtag cầm tay cho hội nghị khách hàng 250 khách.</p>
+<ul class="tags pick"><li><button type="button" data-c="" aria-pressed="true">Tất cả</button></li><li><button type="button" data-c="0" aria-pressed="false">Backdrop</button></li><li><button type="button" data-c="1" aria-pressed="false">Bandroll</button></li><li><button type="button" data-c="2" aria-pressed="false">Standee</button></li><li><button type="button" data-c="3" aria-pressed="false">Bảng số xe</button></li><li><button type="button" data-c="4" aria-pressed="false">Hashtag</button></li><li><button type="button" data-c="5" aria-pressed="false">Gala Dinner</button></li></ul></div><div class="show"><i></i><i></i><i></i><button type="button" data-c="0 5" aria-label="Phóng to ảnh trên sân khấu"><img src="img/p5-01.webp" width="1600" height="719" alt="Backdrop Gala Dinner" loading="lazy"></button><p aria-live="polite">Backdrop Gala Dinner</p></div></div>
+<div class="gal">
+<div class="row">
+<figure data-c="5" style="--r:1.408"><button type="button"><img src="img/p5-02.webp" width="1229" height="873" alt="Gala Dinner thực tế" loading="lazy"></button><figcaption>Gala Dinner thực tế</figcaption></figure>
+<figure data-c="5" style="--r:1.497"><button type="button"><img src="img/p5-03.webp" width="1293" height="864" alt="Hội trường" loading="lazy"></button><figcaption>Hội trường</figcaption></figure>
+<figure data-c="2" style="--r:0.559"><button type="button"><img src="img/p5-10.webp" width="572" height="1024" alt="Standee hội nghị" loading="lazy"></button><figcaption>Standee hội nghị</figcaption></figure>
+<figure data-c="2" style="--r:0.396"><button type="button"><img src="img/p5-09.webp" width="598" height="1512" alt="Standee đoàn" loading="lazy"></button><figcaption>Standee đoàn</figcaption></figure>
+</div>
+<div class="row">
+<figure data-c="1" style="--r:1.333"><button type="button"><img src="img/p5-04.webp" width="1024" height="768" alt="Bandroll tại điểm đón" loading="lazy"></button><figcaption>Bandroll tại điểm đón</figcaption></figure>
+<figure data-c="3" style="--r:1.998"><button type="button"><img src="img/p5-05.webp" width="1181" height="591" alt="Bảng số xe 01" loading="lazy"></button><figcaption>Bảng số xe 01</figcaption></figure>
+<figure data-c="3" style="--r:1.998"><button type="button"><img src="img/p5-06.webp" width="1181" height="591" alt="Bảng số xe 02" loading="lazy"></button><figcaption>Bảng số xe 02</figcaption></figure>
+</div>
+<div class="row">
+<figure data-c="3" style="--r:1.998"><button type="button"><img src="img/p5-07.webp" width="1181" height="591" alt="Bảng số xe 03" loading="lazy"></button><figcaption>Bảng số xe 03</figcaption></figure>
+<figure data-c="4" style="--r:2.458"><button type="button"><img src="img/p5-08.webp" width="1428" height="581" alt="Hashtag cầm tay" loading="lazy"></button><figcaption>Hashtag cầm tay</figcaption></figure>
+</div>
+<div class="row">
+<figure data-c="1" style="--r:6.154"><button type="button"><img src="img/p5-11.webp" width="1600" height="260" alt="Bandroll đoàn" loading="lazy"></button><figcaption>Bandroll đoàn</figcaption></figure>
+</div>
+</div></article>
+<article id="toyota" class="case" style="--g:#12c4b4"><div class="lead-in"><div><h3>Toyota <span>Okayama Đà Nẵng.</span></h3>
+<p class="lead">Bộ nhận diện team building và gala dinner tại Đà Lạt.</p>
+<ul class="tags pick"><li><button type="button" data-c="" aria-pressed="true">Tất cả</button></li><li><button type="button" data-c="0" aria-pressed="false">Backdrop</button></li><li><button type="button" data-c="1" aria-pressed="false">Bandroll</button></li><li><button type="button" data-c="2" aria-pressed="false">LED</button></li><li><button type="button" data-c="3" aria-pressed="false">Team building</button></li><li><button type="button" data-c="4" aria-pressed="false">Gala Dinner</button></li></ul></div><div class="show"><i></i><i></i><i></i><button type="button" data-c="0 3" aria-label="Phóng to ảnh trên sân khấu"><img src="img/p5-13.webp" width="1600" height="800" alt="Backdrop Team Building" loading="lazy"></button><p aria-live="polite">Backdrop Team Building</p></div></div>
+<div class="gal">
+<div class="row">
+<figure data-c="0 3" style="--r:2.000"><button type="button"><img src="img/p5-12.webp" width="1600" height="800" alt="Backdrop Team Building" loading="lazy"></button><figcaption>Backdrop Team Building</figcaption></figure>
+<figure data-c="0 4" style="--r:1.667"><button type="button"><img src="img/p5-14.webp" width="1400" height="840" alt="Backdrop Gala Dinner" loading="lazy"></button><figcaption>Backdrop Gala Dinner</figcaption></figure>
+</div>
+<div class="row">
+<figure data-c="2" style="--r:2.142"><button type="button"><img src="img/p5-15.webp" width="1600" height="747" alt="LED chào mừng" loading="lazy"></button><figcaption>LED chào mừng</figcaption></figure>
+<figure data-c="2" style="--r:1.499"><button type="button"><img src="img/p5-16.webp" width="1172" height="782" alt="Màn hình sảnh thực tế" loading="lazy"></button><figcaption>Màn hình sảnh thực tế</figcaption></figure>
+</div>
+<div class="row">
+<figure data-c="1" style="--r:7.143"><button type="button"><img src="img/p5-17.webp" width="1600" height="224" alt="Bandroll chào mừng" loading="lazy"></button><figcaption>Bandroll chào mừng</figcaption></figure>
+</div>
+<div class="row">
+<figure data-c="1 3" style="--r:7.143"><button type="button"><img src="img/p5-18.webp" width="1600" height="224" alt="Bandroll Team Building" loading="lazy"></button><figcaption>Bandroll Team Building</figcaption></figure>
+</div>
+</div></article>
+<article id="mipec" class="case" style="--g:#9a6bff"><div class="lead-in"><div><h3>Mipec Palace <span>&amp; Promes Center.</span></h3>
+<p class="lead">Ấn phẩm kỷ niệm 10 năm, team building và tham quan Đà Nẵng.</p>
+<ul class="tags pick"><li><button type="button" data-c="" aria-pressed="true">Tất cả</button></li><li><button type="button" data-c="0" aria-pressed="false">Backdrop</button></li><li><button type="button" data-c="1" aria-pressed="false">Thiệp</button></li><li><button type="button" data-c="2" aria-pressed="false">Biển chỉ dẫn</button></li><li><button type="button" data-c="3" aria-pressed="false">Bảng số xe</button></li><li><button type="button" data-c="4" aria-pressed="false">Gala Dinner</button></li></ul></div><div class="show"><i></i><i></i><i></i><button type="button" data-c="0 4" aria-label="Phóng to ảnh trên sân khấu"><img src="img/p5-20.webp" width="1600" height="800" alt="Backdrop Gala Dinner" loading="lazy"></button><p aria-live="polite">Backdrop Gala Dinner</p></div></div>
+<div class="gal">
+<div class="row">
+<figure data-c="0" style="--r:1.679"><button type="button"><img src="img/p5-19.webp" width="962" height="573" alt="Backdrop Team Building" loading="lazy"></button><figcaption>Backdrop Team Building</figcaption></figure>
+<figure data-c="1 4" style="--r:1.271"><button type="button"><img src="img/p5-21.webp" width="1260" height="991" alt="Thiệp chương trình" loading="lazy"></button><figcaption>Thiệp chương trình</figcaption></figure>
+<figure data-c="" style="--r:1.259"><button type="button"><img src="img/p5-23.webp" width="1434" height="1139" alt="Team building thực tế" loading="lazy"></button><figcaption>Team building thực tế</figcaption></figure>
+<figure data-c="2 4" style="--r:0.562"><button type="button"><img src="img/p5-24.webp" width="648" height="1152" alt="Biển chỉ dẫn" loading="lazy"></button><figcaption>Biển chỉ dẫn</figcaption></figure>
+</div>
+<div class="row">
+<figure data-c="3" style="--r:1.998"><button type="button"><img src="img/p5-22.webp" width="1181" height="591" alt="Bảng số xe" loading="lazy"></button><figcaption>Bảng số xe</figcaption></figure>
+<figure data-c="" style="--r:6.154"><button type="button"><img src="img/p5-25.webp" width="1600" height="260" alt="Bandroll chào mừng" loading="lazy"></button><figcaption>Bandroll chào mừng</figcaption></figure>
+</div>
+</div></article>
+<article id="doan-khac"><div class="hrow"><div><h3>Những đoàn <span>khác.</span></h3>
+</div><button class="btn big" id="hold" type="button">Tạm dừng</button></div><div class="set reels"><div class="reel" tabindex="0" role="group" aria-label="Ấn phẩm của các đoàn khác"><figure style="--r:2.469"><button type="button"><img src="img/p5-26.webp" width="1600" height="648" alt="Gala Dinner VNPT" loading="lazy"></button><figcaption>Gala Dinner VNPT</figcaption></figure>
+<figure style="--r:1.799"><button type="button"><img src="img/p5-27.webp" width="1400" height="778" alt="Gala 20 năm Bưu điện" loading="lazy"></button><figcaption>Gala 20 năm Bưu điện</figcaption></figure>
+<figure style="--r:1.600"><button type="button"><img src="img/p5-28.webp" width="1200" height="750" alt="Gala Dinner Solar Z" loading="lazy"></button><figcaption>Gala Dinner Solar Z</figcaption></figure>
+<figure style="--r:1.000"><button type="button"><img src="img/p5-29.webp" width="1000" height="1000" alt="Gala Dinner YUASA" loading="lazy"></button><figcaption>Gala Dinner YUASA</figcaption></figure>
+<figure style="--r:1.887"><button type="button"><img src="img/p5-30.webp" width="1600" height="848" alt="Gala Dinner TSIC" loading="lazy"></button><figcaption>Gala Dinner TSIC</figcaption></figure>
+<figure style="--r:2.000"><button type="button"><img src="img/p5-31.webp" width="1600" height="800" alt="Kỷ niệm 5 năm DANAGO" loading="lazy"></button><figcaption>Kỷ niệm 5 năm DANAGO</figcaption></figure>
+<figure style="--r:1.778"><button type="button"><img src="img/p5-32.webp" width="1536" height="864" alt="Vinh danh DANAGO 2024" loading="lazy"></button><figcaption>Vinh danh DANAGO 2024</figcaption></figure>
+<figure style="--r:2.125"><button type="button"><img src="img/p5-33.webp" width="1600" height="753" alt="Team Building Trancy" loading="lazy"></button><figcaption>Team Building Trancy</figcaption></figure>
+<figure style="--r:1.501"><button type="button"><img src="img/p5-34.webp" width="1174" height="782" alt="Trancy thực tế" loading="lazy"></button><figcaption>Trancy thực tế</figcaption></figure>
+<figure style="--r:1.333"><button type="button"><img src="img/p5-35.webp" width="1200" height="900" alt="Team Building Bưu điện" loading="lazy"></button><figcaption>Team Building Bưu điện</figcaption></figure></div>
+<div class="reel" tabindex="0" role="group" aria-label="Ấn phẩm của các đoàn khác"><figure style="--r:1.929"><button type="button"><img src="img/p5-36.webp" width="1497" height="776" alt="Teambuilding 2026" loading="lazy"></button><figcaption>Teambuilding 2026</figcaption></figure>
+<figure style="--r:2.000"><button type="button"><img src="img/p5-37.webp" width="1062" height="531" alt="Summer Trip IB Studio" loading="lazy"></button><figcaption>Summer Trip IB Studio</figcaption></figure>
+<figure style="--r:1.499"><button type="button"><img src="img/p5-38.webp" width="1042" height="695" alt="Bandroll cổng thực tế" loading="lazy"></button><figcaption>Bandroll cổng thực tế</figcaption></figure>
+<figure style="--r:1.499"><button type="button"><img src="img/p5-39.webp" width="1042" height="695" alt="Ảnh đoàn" loading="lazy"></button><figcaption>Ảnh đoàn</figcaption></figure>
+<figure style="--r:1.499"><button type="button"><img src="img/p5-40.webp" width="1042" height="695" alt="Standee sự kiện" loading="lazy"></button><figcaption>Standee sự kiện</figcaption></figure>
+<figure style="--r:0.425"><button type="button"><img src="img/p5-41.webp" width="340" height="800" alt="LED TSIC" loading="lazy"></button><figcaption>LED TSIC</figcaption></figure>
+<figure style="--r:0.396"><button type="button"><img src="img/p5-42.webp" width="598" height="1512" alt="Supreme" loading="lazy"></button><figcaption>Supreme</figcaption></figure>
+<figure style="--r:0.396"><button type="button"><img src="img/p5-43.webp" width="598" height="1512" alt="PARAMAX" loading="lazy"></button><figcaption>PARAMAX</figcaption></figure>
+<figure style="--r:0.396"><button type="button"><img src="img/p5-44.webp" width="598" height="1512" alt="Espero" loading="lazy"></button><figcaption>Espero</figcaption></figure></div>
+</div></article>
+</div></section>
+<section id="graphic"><div class="wrap"><h2>Graphic <span>designer.</span></h2><p class="lead">Ấn phẩm đồ họa cho nhận diện thương hiệu và truyền thông: bám định hướng thương hiệu, bố cục hài hòa, thông tin rõ ràng.</p>
+<div class="jump"><a href="#ho-so">Hồ sơ năng lực</a><a href="#bang-gia">Bảng giá vé</a><a href="#name-card">Name card</a><a href="#lich-trinh">Lịch trình tour</a></div>
+<article id="ho-so" class="book"><div class="btxt"><h3>Hồ sơ năng lực <span>DANAGO.</span></h3>
+<p class="lead">Bố cục, hình ảnh và nội dung trực quan giới thiệu tổng quan doanh nghiệp, năng lực dịch vụ và dự án tiêu biểu.</p>
+<p class="now" aria-live="polite"><b id="bname">Mockup hồ sơ</b><span id="bnum">1 / 16</span></p><div class="ctl"><button class="btn big" id="bprev" type="button">Trước</button><button class="btn big" id="bnext" type="button">Sau</button></div></div><button id="spread" type="button" aria-label="Phóng to trang đang xem"><img src="img/p6-01.webp" width="1076" height="717" alt="Mockup hồ sơ" loading="lazy"></button><div class="thumbs"><button type="button" aria-current=true><img src="img/p6-01.webp" width="1076" height="717" alt="Mockup hồ sơ" loading="lazy"></button>
+<button type="button"><img src="img/p6-02.webp" width="1200" height="849" alt="Mục lục và giới thiệu" loading="lazy"></button>
+<button type="button"><img src="img/p6-03.webp" width="1200" height="849" alt="Về chúng tôi" loading="lazy"></button>
+<button type="button"><img src="img/p6-04.webp" width="1200" height="849" alt="Hồ sơ pháp lý" loading="lazy"></button>
+<button type="button"><img src="img/p6-05.webp" width="1200" height="849" alt="Đội ngũ" loading="lazy"></button>
+<button type="button"><img src="img/p6-06.webp" width="1200" height="849" alt="Định hướng phát triển" loading="lazy"></button>
+<button type="button"><img src="img/p6-07.webp" width="1200" height="849" alt="Du lịch cùng DANAGO" loading="lazy"></button>
+<button type="button"><img src="img/p6-08.webp" width="1200" height="849" alt="Phản hồi khách hàng" loading="lazy"></button>
+<button type="button"><img src="img/p6-09.webp" width="1200" height="849" alt="Đồng hành và phát triển" loading="lazy"></button>
+<button type="button"><img src="img/p6-10.webp" width="1200" height="849" alt="Đồng hành và phát triển" loading="lazy"></button>
+<button type="button"><img src="img/p6-11.webp" width="1200" height="849" alt="Khách hàng" loading="lazy"></button>
+<button type="button"><img src="img/p6-12.webp" width="1200" height="849" alt="Khách hàng" loading="lazy"></button>
+<button type="button"><img src="img/p6-13.webp" width="1200" height="849" alt="Khách hàng" loading="lazy"></button>
+<button type="button"><img src="img/p6-14.webp" width="1200" height="849" alt="Khách hàng" loading="lazy"></button>
+<button type="button"><img src="img/p6-15.webp" width="933" height="632" alt="Đối tác và lời cảm ơn" loading="lazy"></button>
+<button type="button"><img src="img/p6-16.webp" width="707" height="1000" alt="Bìa hồ sơ" loading="lazy"></button></div></article>
+<article id="bang-gia"><h3>Bảng <span>giá vé.</span></h3>
+<div class="set bento"><figure style="--r:0.708"><button type="button"><img src="img/p6-19.webp" width="566" height="800" alt="Bà Nà Hills, đứng" loading="lazy"></button><figcaption>Bà Nà Hills, đứng</figcaption></figure><div><figure style="--r:1.414"><button type="button"><img src="img/p6-17.webp" width="1000" height="707" alt="Bà Nà Hills, bảng ngang" loading="lazy"></button><figcaption>Bà Nà Hills, bảng ngang</figcaption></figure><figure style="--r:1.414"><button type="button"><img src="img/p6-18.webp" width="1000" height="707" alt="Cổng Trời Đông Giang, bảng ngang" loading="lazy"></button><figcaption>Cổng Trời Đông Giang, bảng ngang</figcaption></figure></div><figure style="--r:0.708"><button type="button"><img src="img/p6-20.webp" width="566" height="800" alt="Đông Giang, đứng" loading="lazy"></button><figcaption>Đông Giang, đứng</figcaption></figure></div></article>
+<article id="name-card" class="cards"><div><h3>Name <span>card.</span></h3>
+</div><div class="set pair"><figure style="--r:1.672"><button type="button"><img src="img/p6-22.webp" width="1087" height="650" alt="Mặt sau" loading="lazy"></button><figcaption>Mặt sau</figcaption></figure><figure style="--r:1.672"><button type="button"><img src="img/p6-21.webp" width="1087" height="650" alt="Mặt trước" loading="lazy"></button><figcaption>Mặt trước</figcaption></figure></div></article>
+<article id="lich-trinh"><div class="hrow"><div><h3>Lịch trình <span>tour.</span></h3>
+<p class="lead">Thông tin điểm đến, thời gian và hoạt động được trình bày trực quan, khoa học, dễ theo dõi.</p>
+</div><div class="ctl"><button class="btn big" id="fprev" type="button">Trước</button><button class="btn big" id="fnext" type="button">Sau</button></div></div><div class="set flow" tabindex="0" role="group" aria-label="Các trang lịch trình tour"><figure style="--r:0.707"><button type="button"><img src="img/p6-23.webp" width="707" height="1000" alt="Bìa tour 3N2Đ" loading="lazy"></button><figcaption>Bìa tour 3N2Đ</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-24.webp" width="707" height="1000" alt="Tóm tắt lịch trình" loading="lazy"></button><figcaption>Tóm tắt lịch trình</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-25.webp" width="707" height="1000" alt="Chi tiết ngày 1" loading="lazy"></button><figcaption>Chi tiết ngày 1</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-26.webp" width="707" height="1000" alt="Chi tiết ngày 2" loading="lazy"></button><figcaption>Chi tiết ngày 2</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-27.webp" width="707" height="1000" alt="Chi tiết ngày 3" loading="lazy"></button><figcaption>Chi tiết ngày 3</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-28.webp" width="707" height="1000" alt="Tour bao gồm" loading="lazy"></button><figcaption>Tour bao gồm</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-29.webp" width="707" height="1000" alt="Tour không bao gồm" loading="lazy"></button><figcaption>Tour không bao gồm</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-30.webp" width="707" height="1000" alt="Chính sách tour" loading="lazy"></button><figcaption>Chính sách tour</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-31.webp" width="707" height="1000" alt="Lưu ý khi đặt tour" loading="lazy"></button><figcaption>Lưu ý khi đặt tour</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-32.webp" width="707" height="1000" alt="Giá theo tiêu chuẩn" loading="lazy"></button><figcaption>Giá theo tiêu chuẩn</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-33.webp" width="707" height="1000" alt="Quy trình thực hiện" loading="lazy"></button><figcaption>Quy trình thực hiện</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-34.webp" width="707" height="1000" alt="Tour đã tổ chức" loading="lazy"></button><figcaption>Tour đã tổ chức</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-35.webp" width="707" height="1000" alt="Đánh giá khách" loading="lazy"></button><figcaption>Đánh giá khách</figcaption></figure>
+<figure style="--r:0.707"><button type="button"><img src="img/p6-36.webp" width="707" height="1000" alt="Thông tin liên hệ" loading="lazy"></button><figcaption>Thông tin liên hệ</figcaption></figure></div></article>
+</div></section>
+<section id="video"><div class="wrap"><h2>Video <span>production.</span></h2><p class="lead">Lên ý tưởng, quay dựng và biên tập video truyền thông nhằm truyền tải thông điệp, quảng bá thương hiệu và thu hút người xem.</p>
+<article id="gioi-thieu-danago" class="promo"><div><h3>Giới thiệu <span>DANAGO.</span></h3>
+<p class="lead">Hình ảnh thương hiệu, năng lực và giá trị doanh nghiệp trong một video.</p>
+</div><a class="btn big" href="https://www.youtube.com/watch?v=cDgjcpHT5D4&amp;t=4s" target="_blank" rel="noopener">Xem trên YouTube</a></article>
+<article><h3>TikTok <span>@danagotravel.</span></h3>
+<p class="lead">Xây dựng và phát triển kênh từ đầu, đạt 1.000 follower. Bấm vào clip để xem.</p>
+<ul class="vids tall">
+<li><a href="https://www.tiktok.com/@danagotravel/video/7685962146940849416" target="_blank" rel="noopener"><img src="img/p7-01.webp" width="820" height="1080" alt="" loading="lazy"><strong>Đằng sau sự thành công tour MICE 350 khách</strong><span class="btn">Xem clip</span></a></li>
+<li><a href="https://www.tiktok.com/@danagotravel/video/7675918126508281106" target="_blank" rel="noopener"><img src="img/p7-02.webp" width="820" height="1080" alt="" loading="lazy"><strong>Công ty du lịch Đà Nẵng TOP 5, mới nhất 2026</strong><span class="btn">Xem clip</span></a></li>
+<li><a href="https://www.tiktok.com/@danagotravel/video/7681608534693350663" target="_blank" rel="noopener"><img src="img/p7-03.webp" width="820" height="1080" alt="" loading="lazy"><strong>24h ở Đà Nẵng đi đâu cho đáng?</strong><span class="btn">Xem clip</span></a></li>
+<li><a href="https://www.tiktok.com/@danagotravel/video/7669983698347134226" target="_blank" rel="noopener"><img src="img/p7-04.webp" width="820" height="1080" alt="" loading="lazy"><strong>HUKAN: Hội nghị và Gala Dinner 250 khách</strong><span class="btn">Xem clip</span></a></li>
+<li><a href="https://www.tiktok.com/@danagotravel/video/7662675588414573845" target="_blank" rel="noopener"><img src="img/p7-05.webp" width="187" height="248" alt="" loading="lazy"><strong>Team building 130 khách</strong><span class="btn">Xem clip</span></a></li>
+<li><a href="https://www.tiktok.com/@danagotravel/video/7694511029895564552" target="_blank" rel="noopener"><img src="img/p7-06.webp" width="186" height="250" alt="" loading="lazy"><strong>Đừng chỉ mời khách hàng đi du lịch</strong><span class="btn">Xem clip</span></a></li>
+<li><a href="https://www.tiktok.com/@danagotravel/video/7690436140914019592" target="_blank" rel="noopener"><img src="img/p7-07.webp" width="190" height="247" alt="" loading="lazy"><strong>Buổi sáng ở biển Đà Nẵng đi đâu và làm gì?</strong><span class="btn">Xem clip</span></a></li>
+<li><a href="https://www.tiktok.com/@danagotravel/video/7688952097546538258" target="_blank" rel="noopener"><img src="img/p7-08.webp" width="190" height="247" alt="" loading="lazy"><strong>Đến Linh Ứng Sơn Trà, đừng chỉ check in!</strong><span class="btn">Xem clip</span></a></li>
+<li><a href="https://www.tiktok.com/@danagotravel/video/7703418984649067794" target="_blank" rel="noopener"><img src="img/p7-09.webp" width="186" height="247" alt="" loading="lazy"><strong>Tour cần sự đa dạng: đến ngay Cổng Trời Đông Giang</strong><span class="btn">Xem clip</span></a></li>
+</ul>
+</article>
+<article><h3>Recap <span>tour đoàn khách.</span></h3>
+<ul class="vids wide">
+<li><a href="https://www.youtube.com/watch?v=rXm1SSc--qk" target="_blank" rel="noopener"><img src="img/p7-10.webp" width="342" height="182" alt="" loading="lazy"><strong>HUKAN Việt Nam, hành trình 250 khách</strong><span class="btn">Xem video</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=QYFY4TizPRw" target="_blank" rel="noopener"><img src="img/p7-11.webp" width="342" height="190" alt="" loading="lazy"><strong>Hãng âm thanh PARAMAX, tham quan Đà Nẵng 120 khách</strong><span class="btn">Xem video</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=o1mdFUtynr4" target="_blank" rel="noopener"><img src="img/p7-12.webp" width="243" height="133" alt="" loading="lazy"><strong>Team building 130 khách Mipec Palace</strong><span class="btn">Xem video</span></a></li>
+</ul>
+</article>
+<article><h3>Video <span>bảng giá vé.</span></h3>
+<ul class="vids wide">
+<li><a href="https://www.youtube.com/watch?v=FQlm01vZuIY" target="_blank" rel="noopener"><img src="img/p7-13.webp" width="1536" height="864" alt="" loading="lazy"><strong>Bà Nà Hills</strong><span class="btn">Xem video</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=7vp19AXZzJE" target="_blank" rel="noopener"><img src="img/p7-14.webp" width="1536" height="864" alt="" loading="lazy"><strong>VinWonders Nam Hội An</strong><span class="btn">Xem video</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=1JzCjMTvjQk" target="_blank" rel="noopener"><img src="img/p7-15.webp" width="1536" height="864" alt="" loading="lazy"><strong>Núi Bà Đen</strong><span class="btn">Xem video</span></a></li>
+</ul>
+</article>
+<article><h3>Kinh nghiệm <span>du lịch.</span></h3>
+<ul class="vids wide">
+<li><a href="https://www.youtube.com/watch?v=sgFv07iBS-s" target="_blank" rel="noopener"><img src="img/p7-16.webp" width="1536" height="864" alt="" loading="lazy"><strong>Đà Nẵng</strong><span class="btn">Xem video</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=_KR2RRYfG6I" target="_blank" rel="noopener"><img src="img/p7-17.webp" width="1536" height="864" alt="" loading="lazy"><strong>Đảo Lý Sơn</strong><span class="btn">Xem video</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=BUfymloRro0" target="_blank" rel="noopener"><img src="img/p7-18.webp" width="1536" height="864" alt="" loading="lazy"><strong>Măng Đen</strong><span class="btn">Xem video</span></a></li>
+</ul>
+</article>
+</div></section>
+<section class="flare" id="diff"><canvas id="fire" aria-hidden="true"></canvas><div class="wrap"><small>DIFF 2026</small><h2>Pháo hoa quốc tế <span>Đà Nẵng.</span></h2><p class="lead">Tham gia triển khai các ấn phẩm truyền thông cho DIFF, lan tỏa hình ảnh sự kiện và truyền tải không khí lễ hội.</p></div></section>
+<section id="du-an"><div class="wrap"><h2>Dự án <span>tiêu biểu.</span></h2><p class="lead">Những dự án thể hiện năng lực sáng tạo, tư duy hình ảnh và kinh nghiệm triển khai sản phẩm truyền thông thực tế.</p>
+<div class="canva"><div class="duo"><div class="stage a1" style="--w:55.603%;--x:5.690%;aspect-ratio:645/636">
+<button type="button" class="fr" style="left:0.000%;top:0.000%;width:30.388%"><img src="img/p9-08.webp" width="849" height="1200" alt="Tờ rơi giảm ngay 10%" loading="lazy"></button>
+<button type="button" class="fr" style="left:36.279%;top:0.000%;width:30.388%"><img src="img/p9-07.webp" width="849" height="1200" alt="Tờ rơi bảng giá vé" loading="lazy"></button>
+<button type="button" class="fr" style="left:49.147%;top:51.415%;width:50.853%"><img src="img/p9-05.webp" width="1063" height="638" alt="Discount card giảm 31%" loading="lazy"></button>
+<button type="button" class="fr" style="left:0.000%;top:68.868%;width:50.853%"><img src="img/p9-06.webp" width="1063" height="638" alt="Discount card, hướng dẫn sử dụng" loading="lazy"></button>
+<h4 style="left:22.326%;top:47.327%;width:16.899%;--s:4.250cqw;text-align:right">TỜ RƠI</h4>
+<h4 style="left:4.806%;top:58.805%;width:34.574%;--s:3.764cqw;text-align:right">DISCOUNT CARD</h4>
+</div>
+<div class="stage a2" style="--w:28.448%;--x:69.138%;aspect-ratio:330/690">
+<img class="phone" src="img/p9-04.webp" width="1289" height="1600" alt="Bài đăng bán vé pháo hoa trên Fanpage DANAGO, hiển thị trên điện thoại" loading="lazy" style="left:-26.667%;top:5.217%;width:152.727%"></div>
+</div>
+<div class="stage b" style="--w:88.621%;--x:5.690%;aspect-ratio:1028/474">
+<button type="button" class="" style="left:0.097%;top:17.722%;width:25.681%"><img src="img/p9-11.webp" width="396" height="441" alt="Săn vé DIFF 2026" loading="lazy"></button>
+<button type="button" class="" style="left:32.004%;top:0.211%;width:35.992%"><img src="img/p9-10.webp" width="396" height="441" alt="Đêm khai mạc, ưu đãi lên tới 35%" loading="lazy"></button>
+<button type="button" class="" style="left:74.222%;top:17.722%;width:25.681%"><img src="img/p9-09.webp" width="469" height="522" alt="Đêm khai mạc, giảm 35%" loading="lazy"></button>
+<h4 style="left:10.311%;top:91.139%;width:79.377%;--s:4.160cqw;text-align:center">POSTER</h4>
+</div>
+<div class="stage c" style="--w:88.621%;--x:5.690%;aspect-ratio:1028/450">
+<button type="button" class="fr" style="left:0.097%;top:0.889%;width:25.778%"><img src="img/p9-12.webp" width="990" height="1400" alt="Bảng giá đêm khai mạc 30.05.2026" loading="lazy"></button>
+<button type="button" class="fr" style="left:30.934%;top:12.889%;width:38.327%"><img src="img/p9-14.webp" width="1600" height="1132" alt="Bảng giá đêm diễn thường 13.06.2026" loading="lazy"></button>
+<button type="button" class="fr" style="left:74.125%;top:0.889%;width:25.778%"><img src="img/p9-13.webp" width="990" height="1400" alt="Bảng giá đêm diễn thường 06.06.2026" loading="lazy"></button>
+<h4 style="left:10.311%;top:86.222%;width:79.377%;--s:4.160cqw;text-align:center">BẢNG GIÁ VÉ DIFF</h4>
+</div>
+<div class="stage d" style="--w:64.224%;--x:17.931%;aspect-ratio:745/470">
+<button type="button" class="fr" style="left:0.000%;top:1.064%;width:100.000%"><img src="img/p9-15.webp" width="1600" height="812" alt="Standee tại MM Market" loading="lazy"></button>
+<h4 style="left:0.268%;top:88.085%;width:99.463%;--s:5.210cqw;text-align:center">STANDEE TẠI MM MARKET</h4>
+</div>
+</div>
+<article class="framed"><h4>Video quảng bá DIFF 2026</h4><ul class="vids wide">
+<li><a href="https://www.youtube.com/watch?v=xFDvZYDI4Rk" target="_blank" rel="noopener"><img src="img/p9-01.webp" width="343" height="191" alt="" loading="lazy"><strong>Ưu đãi 25% đêm khai mạc 30/05</strong><span class="btn">Xem video</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=-kDZ8kjb0VY" target="_blank" rel="noopener"><img src="img/p9-02.webp" width="1536" height="864" alt="" loading="lazy"><strong>DIFF 2026: Lịch bắn chính thức</strong><span class="btn">Xem video</span></a></li>
+<li><a href="https://www.youtube.com/watch?v=NrbC5IxFF6U" target="_blank" rel="noopener"><img src="img/p9-03.webp" width="236" height="146" alt="" loading="lazy"><strong>[Chính thức] Công bố giá vé DIFF 2026</strong><span class="btn">Xem video</span></a></li>
+</ul>
+</article>
+<article id="year-end-party" class="side"><div><h3>Year End Party <span>HTcons.</span></h3>
+<p class="lead">Video recap Lookback 2025, backdrop và thiệp sự kiện, lưu giữ dấu ấn hành trình với hình ảnh đồng bộ.</p>
+</div><div class="gal"><div class="row"><figure style="--r:1.401"><video src="video/htcons-backdrop.mp4" poster="img/p10-01.webp" controls muted loop playsinline preload="none" aria-label="Backdrop Year End Party"></video><figcaption>Backdrop Year End Party</figcaption></figure><figure style="--r:1.778"><video src="video/htcons-recap.mp4" poster="img/p10-02.webp" controls playsinline preload="none" aria-label="Video recap nhìn lại năm 2025"></video><figcaption>Video recap nhìn lại năm 2025</figcaption></figure><figure style="--r:0.708"><button type="button"><img src="img/p10-03.webp" width="566" height="800" alt="Thiệp mời" loading="lazy"></button><figcaption>Thiệp mời</figcaption></figure></div></div></article>
+<article><h3>Chợ Lá <span>mùa thu.</span></h3>
+<p class="lead">Backdrop, menu và thẻ đeo tên đồng bộ, truyền tải tinh thần của sự kiện.</p>
+<ul class="tags"><li>Backdrop</li><li>Menu</li><li>Thẻ đeo BTC</li></ul>
+<div class="gal airy"><div class="row"><figure style="--r:1.545"><button type="button"><img src="img/p10-07.webp" width="1004" height="650" alt="Thẻ đeo BTC" loading="lazy"></button><figcaption>Thẻ đeo BTC</figcaption></figure><figure style="--r:1.545"><button type="button"><img src="img/p10-05.webp" width="1004" height="650" alt="Thẻ đeo BTC" loading="lazy"></button><figcaption>Thẻ đeo BTC</figcaption></figure><figure style="--r:1.545"><button type="button"><img src="img/p10-06.webp" width="1004" height="650" alt="Thẻ đeo BTC" loading="lazy"></button><figcaption>Thẻ đeo BTC</figcaption></figure></div><div class="row"><figure style="--r:1.321"><button type="button"><img src="img/p10-04.webp" width="1400" height="1060" alt="Backdrop sự kiện" loading="lazy"></button><figcaption>Backdrop sự kiện</figcaption></figure><figure style="--r:0.708"><button type="button"><img src="img/p10-08.webp" width="849" height="1200" alt="Menu Thiện Hòa" loading="lazy"></button><figcaption>Menu Thiện Hòa</figcaption></figure><figure style="--r:0.708"><button type="button"><img src="img/p10-09.webp" width="849" height="1200" alt="Menu Thiện Mỹ" loading="lazy"></button><figcaption>Menu Thiện Mỹ</figcaption></figure><figure style="--r:0.708"><button type="button"><img src="img/p10-10.webp" width="849" height="1200" alt="Menu Thiện Đức" loading="lazy"></button><figcaption>Menu Thiện Đức</figcaption></figure><figure style="--r:0.708"><button type="button"><img src="img/p10-11.webp" width="849" height="1200" alt="Menu Gian hàng Mơ" loading="lazy"></button><figcaption>Menu Gian hàng Mơ</figcaption></figure></div></div></article>
+</div></section>
+<section id="social"><div class="wrap"><h2>Social <span>media.</span></h2><p class="lead">Xây dựng nội dung và thiết kế ấn phẩm trên mạng xã hội, lan tỏa hình ảnh thương hiệu, tăng tương tác và thu hút khách hàng.</p>
+<article><h3>Fanpage <span>DANAGO.</span></h3><p class="lead">Đối tác chiến lược DIFF 2026.</p><div class="social"><img src="img/fanpage.webp" width="1224" height="876" alt="Fanpage DANAGO trên điện thoại cùng bốn bài đăng ưu đãi vé pháo hoa" loading="lazy"><div class="gal"><div class="row"><figure style="--r:0.984"><button type="button"><img src="img/p11-01.webp" width="562" height="571" alt="Đà Nẵng tháng 9" loading="lazy"></button><figcaption>Đà Nẵng tháng 9</figcaption></figure><figure style="--r:0.986"><button type="button"><img src="img/p11-02.webp" width="562" height="570" alt="Du lịch Đà Nẵng dịp 2/9" loading="lazy"></button><figcaption>Du lịch Đà Nẵng dịp 2/9</figcaption></figure><figure style="--r:0.462"><button type="button"><img src="img/p11-03.webp" width="563" height="1218" alt="DIFF 2026" loading="lazy"></button><figcaption>DIFF 2026</figcaption></figure><figure style="--r:0.462"><button type="button"><img src="img/p11-04.webp" width="563" height="1218" alt="Bà Nà Hills" loading="lazy"></button><figcaption>Bà Nà Hills</figcaption></figure></div></div>
+</div></article></div></section>
+</main>
+<footer class="flare end" id="lien-he"><section class="wrap"><p>Cảm ơn bạn đã dành thời gian khám phá portfolio của tôi.</p><h2>Let’s work <span>together.</span></h2>
+<dl class="facts"><div><dt>Điện thoại</dt><dd><a href="tel:+84775574494">0775 574 494</a></dd></div><div><dt>Zalo</dt><dd><a href="https://zalo.me/0775574494" target="_blank" rel="noopener">0775 574 494</a></dd></div><div><dt>Email</dt><dd><a href="mailto:dantuan3009@gmail.com">dantuan3009@gmail.com</a></dd></div><div><dt>Địa điểm</dt><dd>Đà Nẵng</dd></div></dl><p>© 2027 Võ Lê Dân Tuấn</p></section></footer>
+<dialog id="box" aria-labelledby="ttl"><div class="veil"></div><div class="panel"><div class="bar"><p><b id="ttl"></b><span id="sub"></span></p><a class="btn" id="go" href="#" hidden></a><button class="btn" id="prev" type="button">Trước</button><button class="btn" id="next" type="button">Sau</button></div><div class="view" tabindex="0"></div><button id="close" type="button" aria-label="Đóng">×</button></div><img id="ghost" alt="" hidden></dialog>
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,mouse=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const ease='cubic-bezier(.16,1,.3,1)';
+
+// Menu điện thoại
+const menu=$('#menu'),nav=$('#nav');
+const toggle=on=>{nav.classList.toggle('open',on);menu.setAttribute('aria-expanded',on)};
+menu.onclick=()=>toggle(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.closest('a'))toggle(false)};
+
+// Thanh tiến trình cuộn, mục đang xem, chiều sâu khi cuộn
+const links=$$('#nav a'),spots=links.map(a=>$(a.getAttribute('href'))),bar=$('#bar'),top=$('.top');
+let queued=false;
+const onScroll=()=>{queued=false;const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;
+ bar.style.transform=`scaleX(${max>0?y/max:0})`;
+ let cur=-1;spots.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=i});
+ links.forEach((a,i)=>a.classList.toggle('on',i===cur));
+ if(!still&&y<innerHeight*1.2){top.style.transform=`translateY(${y*.12}px)`;top.style.opacity=Math.max(.15,1-y/innerHeight*.9)}};
+addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(onScroll)}},{passive:true});
+
+if(!still){
+ // Tiêu đề: từng dòng trồi lên khỏi mặt nạ
+ for(const h of $$('h1,h2,h3')){for(const n of [...h.childNodes]){if(!n.textContent.trim()){n.remove();continue}
+  const ln=document.createElement('span'),li=document.createElement('i');ln.className='ln';
+  if(n.nodeType===3){ln.style.color='inherit';n.replaceWith(ln);li.append(n)}else{n.classList.add('ln');li.append(...n.childNodes);n.append(li);continue}
+  ln.append(li)}}
+ // Mỗi loại phần tử có một kiểu xuất hiện riêng
+ const kinds=[
+  ['h1,h2,h3','title'],['.tags','tags'],
+  ['.lead,.top p,small,.about>div>.btn,h4,.facts>div,.job,.jobs a,.nums>div,.promo .btn,.end p,.promo','up'],
+  ['.about>div>img,.social>img,.tilt','zoom'],['.chips li,.jump a','pop'],
+  ['.picks a,.reel,figure:not(.reel *),.case .lead-in,.book,.cards,.vids li,.stage button,.phone','card']];
+ const type=new Map();
+ for(const [s,k] of kinds)for(const el of $$(s))if(!type.has(el)){type.set(el,k);el.classList.add('hid')}
+ const from={up:{opacity:0,translate:'0 34px'},zoom:{opacity:0,scale:.88},pop:{opacity:0,scale:.6},card:{opacity:0,translate:'0 64px',scale:.94}};
+ const count=el=>{const b=el.querySelector('b'),end=b.textContent,n=+end.replace(/\D/g,''),plus=end.includes('+')?'+':'',t0=performance.now();
+  const step=t=>{const k=Math.min(1,Math.max(0,(t-t0)/1500)),v=Math.round(n*(1-(1-k)**4));b.textContent=k<1?(n<10?'0'+v:v.toLocaleString('vi-VN'))+plus:end;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+ const enter=(el,d)=>{const k=type.get(el);el.classList.remove('hid');
+  if(k==='title')el.querySelectorAll('.ln>i').forEach((l,i)=>l.animate([{translate:'0 125%',rotate:'2deg'},{translate:'0 0',rotate:'0deg'}],{duration:1050,delay:d+i*130,easing:ease,fill:'backwards'}));
+  else if(k==='tags')[...el.children].forEach((l,i)=>{l.animate([{opacity:0,translate:'-22px 0'},{opacity:1,translate:'0 0'}],{duration:650,delay:d+i*110,easing:ease,fill:'backwards'})});
+  else{const a=el.animate([from[k],{}],{duration:k==='card'?1000:850,delay:d,easing:ease,fill:'backwards'});if(el.matches('.phone'))a.onfinish=()=>el.classList.add('live')}
+  if(el.parentElement.matches('.nums'))count(el)};
+ const seen=new IntersectionObserver(es=>{let i=0;for(const e of es)if(e.isIntersecting){seen.unobserve(e.target);enter(e.target,Math.min(i++*85,700))}},{rootMargin:'0px 0px -7% 0px'});
+ for(const el of type.keys())seen.observe(el);
+
+ // Nghiêng 3D theo chuột
+ if(mouse){
+  for(const el of $$('.picks a'))
+   {el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(900px) rotateX(${-y*9}deg) rotateY(${x*11}deg)`});
+    el.addEventListener('pointerleave',()=>{el.animate([{transform:el.style.transform},{transform:'none'}],{duration:500,easing:ease});el.style.transform=''})}
+  $('.hero').addEventListener('pointermove',e=>{$('.tilt').style.transform=`translate(${(e.clientX/innerWidth-.5)*-26}px,${(e.clientY/innerHeight-.5)*-20}px)`});
+ }
+
+ // Chạy canvas chỉ khi đang nhìn thấy
+ const stage=(cv,draw)=>{const g=cv.getContext('2d');let on=false,w=0,h=0,last=0;
+  const fit=()=>{const d=Math.min(devicePixelRatio||1,1.5);w=cv.clientWidth;h=cv.clientHeight;cv.width=w*d;cv.height=h*d;g.setTransform(d,0,0,d,0,0)};
+  const loop=t=>{if(!on)return;draw(g,w,h,Math.min(50,t-last)/16.7,t);last=t;requestAnimationFrame(loop)};
+  const size=new ResizeObserver(fit);size.observe(cv);fit();
+  const vis=new IntersectionObserver(([e])=>{const was=on;on=e.isIntersecting;if(on&&!was){last=performance.now();requestAnimationFrame(loop)}});vis.observe(cv)};
+ // Bầu trời sao ở đầu trang
+ const stars=Array.from({length:90},()=>({x:Math.random(),y:Math.random(),r:.4+Math.random()*1.3,p:Math.random()*6.3,v:.00003+Math.random()*.00009}));
+ stage($('#stars'),(g,w,h,dt,t)=>{g.clearRect(0,0,w,h);g.fillStyle='#8fd0ff';for(const s of stars){s.y-=s.v*dt;if(s.y<0)s.y=1;g.globalAlpha=.2+.55*Math.abs(Math.sin(t/1400+s.p));g.beginPath();g.arc(s.x*w,s.y*h,s.r,0,6.3);g.fill()}g.globalAlpha=1});
+ // Pháo hoa ở phần DIFF 2026
+ const colors=['#8fd0ff','#ffffff','#ffd166','#ff6b6b','#1e9bf5'],sparks=[],rockets=[];let wait=0;
+ const burst=(x,y)=>{const c=colors[Math.random()*colors.length|0],n=46,p=2.2+Math.random()*2;for(let i=0;i<n;i++){const a=i/n*6.283,s=p*(.55+Math.random()*.5);sparks.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:1,c})}};
+ stage($('#fire'),(g,w,h,dt)=>{g.clearRect(0,0,w,h);wait-=dt;
+  if(wait<0&&rockets.length<3){wait=32+Math.random()*40;const side=Math.random()<.5?Math.random()*.27:.73+Math.random()*.27;rockets.push({x:side*w,y:h,to:h*(.15+Math.random()*.35)})}
+  g.lineWidth=2;g.lineCap='round';
+  for(let i=rockets.length;i--;){const r=rockets[i];r.y-=6*dt;g.strokeStyle='#fff';g.globalAlpha=.8;g.beginPath();g.moveTo(r.x,r.y);g.lineTo(r.x,r.y+16);g.stroke();if(r.y<r.to){burst(r.x,r.y);rockets.splice(i,1)}}
+  for(let i=sparks.length;i--;){const s=sparks[i];s.x+=s.vx*dt;s.y+=s.vy*dt;s.vx*=.98**dt;s.vy=s.vy*.98**dt+.035*dt;s.l-=.014*dt;if(s.l<=0){sparks.splice(i,1);continue}
+   g.globalAlpha=s.l;g.strokeStyle=s.c;g.beginPath();g.moveTo(s.x,s.y);g.lineTo(s.x-s.vx*3,s.y-s.vy*3);g.stroke()}
+  g.globalAlpha=1});
+ $('#diff').addEventListener('pointerdown',e=>{const r=$('#fire').getBoundingClientRect();burst(e.clientX-r.left,e.clientY-r.top)});
+}
+
+// Khung xem: ảnh phóng ra từ vị trí của nó, đóng thì thu về chỗ cũ
+const box=$('#box'),panel=$('.panel'),veil=$('.veil'),view=$('.view'),ghost=$('#ghost'),go=$('#go'),steps=[$('#prev'),$('#next')];
+const casts=new Map();let set=[],at=0,source=null,title='',busy=false;
+const shape=i=>{const r=i.getBoundingClientRect(),k=Math.min(r.width/i.naturalWidth,r.height/i.naturalHeight)||1,w=i.naturalWidth*k,h=i.naturalHeight*k;return i.closest('.one')?{left:r.left+(r.width-w)/2,top:r.top+(r.height-h)/2,width:w,height:h}:r};
+const show=i=>{at=(i+set.length)%set.length;source=set[at];view.innerHTML='';const im=new Image;im.src=source.src;im.alt=source.alt;view.append(im);$('#ttl').textContent=source.alt;$('#sub').textContent=[title,`${at+1}/${set.length}`].filter(Boolean).join(' · ');return im};
+const morph=(a,b,src,ms)=>{ghost.src=src;ghost.hidden=false;ghost.style.width=b.width+'px';ghost.style.height=b.height+'px';
+ const tf=r=>`translate(${r.left}px,${r.top}px) scale(${r.width/b.width},${r.height/b.height})`;
+ return ghost.animate([{transform:tf(a)},{transform:tf(b)}],{duration:ms,easing:ease,fill:'both'}).finished};
+const fade=(o,ms)=>{for(const el of[veil,panel])el.animate([{opacity:o?0:1},{opacity:o?1:0}],{duration:ms,easing:'ease-out',fill:'both'})};
+const open=async im=>{const a=source.getBoundingClientRect();box.showModal();view.scrollTop=0;if(still)return;busy=true;fade(1,380);
+ try{await im.decode()}catch{}
+ im.style.opacity=0;await morph(a,shape(im),source.src,620);im.style.opacity='';ghost.hidden=true;busy=false};
+const close=async()=>{if(busy)return;const im=view.querySelector('img'),b=source.getBoundingClientRect();
+ if(!still&&im&&b.bottom>0&&b.top<innerHeight&&b.width){busy=true;const a=shape(im);im.style.opacity=0;fade(0,340);await morph(a,b,source.src,460);ghost.hidden=true;busy=false}
+ else if(!still){fade(0,200);await new Promise(r=>setTimeout(r,200))}
+ box.close()};
+const heading=el=>{const s=headText(el);return s.replace(/\.$/,'')};
+const headText=el=>{const h=el?.closest('article,section')?.querySelector('h3,h2');return h?[...h.children].map(x=>x.textContent.trim()).join(' ')||h.textContent:''};
+const single=on=>{view.className='view '+(on?'one':'many');steps.forEach(b=>b.hidden=!on);go.hidden=on};
+document.addEventListener('click',e=>{const b=e.target.closest('figure button,.stage button');if(!b)return;
+ single(true);const c=b.closest('.case'),src=b.firstElementChild;set=c?casts.get(c):[...b.closest('.gal,.canva,.set').querySelectorAll('figure:not([aria-hidden]) img,.stage button img')];title=heading(b);
+ const n=set.findIndex(i=>i.getAttribute('src')===src.getAttribute('src')),im=show(n);source=src;open(im)});
+// Ba dự án nổi bật ở đầu trang: xem nhanh rồi tới dự án
+for(const a of $$('.picks a'))a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey)return;e.preventDefault();single(false);
+ const art=$(a.getAttribute('href')),yt=art.querySelector('a.btn');source=a.querySelector('img');set=[];
+ $('#ttl').textContent=a.querySelector('b').textContent;$('#sub').textContent=a.querySelector('div').firstChild.textContent;
+ view.innerHTML='';const p=document.createElement('p');p.textContent=art.querySelector('.lead').textContent;view.append(p);
+ const add=s=>{const i=new Image;i.src=s;i.alt='';view.append(i);return i},first=add(source.src);
+ const more=[...art.querySelectorAll('figure img,figure video,.thumbs img')].map(m=>m.poster||m.src).filter(s=>!s.endsWith('p10-01.webp'));more.forEach(add);
+ go.textContent=yt?'Xem trên YouTube':'Xem dự án →';go.href=yt?yt.href:a.getAttribute('href');yt?(go.target='_blank',go.rel='noopener'):go.removeAttribute('target');
+ open(first)});
+go.onclick=e=>{if(go.target)return;e.preventDefault();const to=$(go.getAttribute('href'));box.close();to.scrollIntoView()};
+steps[0].onclick=()=>slide(-1);steps[1].onclick=()=>slide(1);
+const slide=d=>{if(busy||set.length<2)return;const im=show(at+d);if(!still)im.animate([{opacity:0,translate:d*70+'px 0'},{opacity:1,translate:'0 0'}],{duration:450,easing:ease})};
+$('#close').onclick=close;veil.onclick=close;
+box.addEventListener('cancel',e=>{e.preventDefault();close()});
+box.onclick=e=>{if(e.target===box)close()};
+box.onkeydown=e=>{if(view.classList.contains('one')){if(e.key==='ArrowLeft')slide(-1);if(e.key==='ArrowRight')slide(1)}};
+// Từng đoàn: chọn loại ấn phẩm thì ảnh đó lên sân khấu, các ảnh cùng loại sáng lên
+for(const c of $$('.case')){const lamp=c.querySelector('.show button'),big=lamp.firstElementChild,name=c.querySelector('.show p'),figs=[...c.querySelectorAll('figure')],star=big.cloneNode();
+ star.removeAttribute('loading');casts.set(c,[star,...figs.map(f=>f.querySelector('img'))]);
+ const has=(el,k)=>el.dataset.c.split(' ').includes(k),chips=[...c.querySelectorAll('.pick button')];
+ chips.forEach(b=>b.onclick=()=>{const k=b.dataset.c;chips.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  figs.forEach(f=>{const on=!k||has(f,k);f.classList.toggle('dim',!on);f.classList.toggle('hit',!!k&&on)});
+  const next=!k||has(lamp,k)?star:figs.find(f=>has(f,k)).querySelector('img');
+  if(next.getAttribute('src')===big.getAttribute('src'))return;big.src=next.src;big.alt=next.alt;name.textContent=next.alt;
+  if(!still)big.animate([{opacity:0,transform:'translateY(16%) scale(.86)'},{}],{duration:800,easing:ease})});
+ lamp.onclick=()=>{single(true);set=casts.get(c);title=heading(c);const im=show(set.findIndex(i=>i.getAttribute('src')===big.getAttribute('src')));source=big;open(im)}}
+// Những đoàn khác: hai dải ảnh tự trôi ngược chiều, dừng khi rê chuột, chạm hoặc bấm Tạm dừng
+const hold=$('#hold');let paused=still;if(still)hold.hidden=true;
+hold.onclick=()=>{paused=!paused;hold.textContent=paused?'Chạy tiếp':'Tạm dừng'};
+if(!still)$$('.reel').forEach((el,i)=>{const own=[...el.children];for(const f of own){const x=f.cloneNode(true);x.setAttribute('aria-hidden','true');x.querySelector('button').tabIndex=-1;el.append(x)}
+ let on=false,rest=0,pos=0,last=0,over=false;const span=()=>el.children[own.length].offsetLeft-el.children[0].offsetLeft;
+ const nap=()=>{rest=performance.now()+2500};el.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')over=true});el.addEventListener('pointerleave',()=>{over=false});
+ for(const n of['touchstart','touchmove','wheel','keydown'])el.addEventListener(n,nap,{passive:true});
+ const run=t=>{if(!on)return;const dt=Math.min(50,t-last);last=t;const s=span();if(Math.abs(el.scrollLeft-pos)>2)pos=el.scrollLeft;
+  if(!paused&&!over&&t>rest&&!box.open){pos+=(i?-1:1)*dt*.045;if(pos>=s)pos-=s;if(pos<=0)pos+=s;el.scrollLeft=pos}requestAnimationFrame(run)};
+ const eye=new IntersectionObserver(([e])=>{const was=on;on=e.isIntersecting;if(on&&!was){last=performance.now();requestAnimationFrame(run)}});eye.observe(el)});
+// Hồ sơ năng lực: lật từng trang
+const thumbs=$$('.thumbs button'),spread=$('#spread'),page=spread.querySelector('img');let leaf=0;
+const turn=i=>{const d=i>leaf?1:-1;leaf=(i+thumbs.length)%thumbs.length;const b=thumbs[leaf],im=b.querySelector('img');
+ thumbs.forEach(x=>x.removeAttribute('aria-current'));b.setAttribute('aria-current','true');page.src=im.src;page.alt=im.alt;$('#bname').textContent=im.alt;$('#bnum').textContent=`${leaf+1} / ${thumbs.length}`;
+ const s=b.parentElement;s.scrollTo({left:b.offsetLeft-s.offsetLeft-(s.clientWidth-b.offsetWidth)/2,behavior:still?'auto':'smooth'});
+ if(!still)page.animate([{opacity:0,transform:`translateX(${d*14}%) rotateY(${d*-62}deg)`},{}],{duration:800,easing:ease})};
+thumbs.forEach((b,i)=>b.onclick=()=>turn(i));$('#bprev').onclick=()=>turn(leaf-1);$('#bnext').onclick=()=>turn(leaf+1);
+spread.onclick=()=>{single(true);set=thumbs.map(b=>b.firstElementChild);title='Hồ sơ năng lực DANAGO';const im=show(leaf);source=page;open(im)};
+// Lịch trình tour: dải trang nghiêng 3D, trang ở giữa nổi lên
+const flow=$('.flow'),pages=[...flow.children];let near=0,waiting=false;
+const bend=()=>{waiting=false;const c=flow.scrollLeft+flow.clientWidth/2,step=pages[1].offsetLeft-pages[0].offsetLeft;let best=1e9;
+ pages.forEach((f,i)=>{const d=(f.offsetLeft+f.offsetWidth/2-c)/step,k=Math.max(-2,Math.min(2,d));if(Math.abs(d)<best){best=Math.abs(d);near=i}
+  if(!still){f.firstElementChild.style.transform=`perspective(1100px) rotateY(${-k*20}deg) scale(${1-Math.abs(k)*.09})`;f.style.filter=`brightness(${1-Math.abs(k)*.22})`}})};
+const glide=(i,how)=>{const f=pages[Math.max(0,Math.min(pages.length-1,i))];flow.scrollTo({left:f.offsetLeft+f.offsetWidth/2-flow.clientWidth/2,behavior:how||(still?'auto':'smooth')})};
+flow.addEventListener('scroll',()=>{if(!waiting){waiting=true;requestAnimationFrame(bend)}},{passive:true});
+$('#fprev').onclick=()=>glide(near-1);$('#fnext').onclick=()=>glide(near+1);
+const refit=new ResizeObserver(()=>{glide(near,'instant');bend()});near=2;refit.observe(flow);
+onScroll();
+}</script></body></html>
